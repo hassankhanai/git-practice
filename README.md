@@ -439,7 +439,7 @@ Hi username! You've successfully authenticated.
 
 ---
 
-# 19. Most Common Interview Questions
+# 19. Most Common Questions
 
 ### What is Git?
 
